@@ -22,7 +22,7 @@ spec:
       chunkSize: 512
       overlap: 64
   librarian:
-    image: ghcr.io/xynolog/xynolog-librarian:latest
+    image: ghcr.io/xynolog/xynolog-librarian:26.12.0@sha256:add4c5f6ab40ac266e98319359897dd946ccf829a15760099e9b27d273072b7c
     resources:
       limits:
         memory: 2G
@@ -31,13 +31,13 @@ spec:
     search:
       semanticFloor: 0.6
   smelter:
-    image: ghcr.io/xynolog/xynolog-smelter:latest
+    image: ghcr.io/xynolog/xynolog-smelter:26.12.0@sha256:ac552be68d035e9c35622d658725cc4557f97085bf43a91c1b506793383f8d4a
     resources:
       limits:
         memory: 2G
     pdfsAtOnce: 1
   weaver:
-    image: ghcr.io/xynolog/xynolog-weaver:latest
+    image: ghcr.io/xynolog/xynolog-weaver:26.12.0@sha256:d086917bef43f684cd89ae32ba27b4ca238f9a2ace385332ce0757b309d69b5d
     resources:
       limits:
         memory: 2G
